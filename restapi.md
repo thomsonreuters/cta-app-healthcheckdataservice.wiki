@@ -1,1 +1,1 @@
-See [cta-healthcheck Restapi](https://git.sami.int.thomsonreuters.com/compass/cta-app-healthcheckdataservice/wikis/restapi)
+See [cta-healthcheck Restapi](https://git.sami.int.thomsonreuters.com/compass/cta-healthcheck/wikis/restapi)
